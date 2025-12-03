@@ -1,0 +1,39 @@
+.box{
+    font-size: small;
+    text-align: center;
+    display: inline-block;
+    width: 50px;
+    height: 45px;
+    /* margin: 20px; */
+    border-color: black;
+    background-color: rgb(139, 139, 216);
+
+}
+div{
+    width:400px;
+    height:200px;
+    color: brown;
+    display: flex;
+    background-color: aquamarine;
+    justify-content: space-around;
+    flex-direction: row;
+    border: 5px;
+}
+#gradiant{
+    margin: 100px;
+    background-image: linear-gradient(to right, red, yellow);
+    color: white;
+    text-shadow: 5px;
+    font-size: larger;
+    font-weight: 900;
+    text-align: center;
+}
+#gradiant2{
+    margin: 100px;
+    text-shadow: 5px;
+    font-size: larger;
+    font-weight: 900;
+    color: white;
+    text-align: center;
+    background-image: radial-gradient(circle at center,red,yellow);
+}
